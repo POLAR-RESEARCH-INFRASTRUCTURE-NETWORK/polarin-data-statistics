@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T17:46:03.435280+00:00",
+  "generated_at": "2026-11-30T18:50:03.847246+00:00",
   "source": "https://geonetwork.s4polarin.eu/polarin-catalogue-api/records",
   "records_downloaded": 11382,
   "total_records_reported": 11382,
@@ -31,8 +31,8 @@
     "Polish Polar Station Hornsund, PL": 2,
     "MV Le Commandant Charcot, FR": 2,
     "Barrow Arctic Research Center, US": 2,
-    "Whapmagoostui-Kuujjuarapik Research Complex, CA": 1,
-    "Troll Research Station, NO": 1
+    "Troll Research Station, NO": 1,
+    "Whapmagoostui-Kuujjuarapik Research Complex, CA": 1
   },
   "by_ri_type": {
     "Vessels": 1017,
